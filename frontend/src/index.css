@@ -1,0 +1,124 @@
+@import "@fontsource/noto-sans/latin-400.css";
+@import "@fontsource/noto-sans/latin-600.css";
+@import "@fontsource/noto-sans-devanagari/devanagari-400.css";
+@import "@fontsource/noto-sans-devanagari/devanagari-600.css";
+@import "@fontsource/noto-sans-kannada/kannada-400.css";
+@import "@fontsource/noto-sans-kannada/kannada-600.css";
+@import "@fontsource/noto-sans-kannada/kannada-700.css";
+@import "@fontsource/baloo-2/latin-600.css";
+@import "@fontsource/baloo-2/latin-700.css";
+@import "@fontsource/baloo-2/devanagari-600.css";
+@import "@fontsource/baloo-2/devanagari-700.css";
+@import "tailwindcss";
+
+/*
+  Seekho Saathi tokens.
+  Kids: a school blackboard (board/chalk) framed by a pale morning sky, with
+  turmeric and peacock as the two action colours. Shadows are a solid "slate
+  edge" rather than soft blur, so every tappable thing looks like a thing.
+  Teachers: same ink + peacock, quiet neutral surface, no display face.
+*/
+@theme {
+  --font-display: "Baloo 2", "Noto Sans Kannada", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Kannada", system-ui, sans-serif;
+
+  --color-sky: #e8f1f7;
+  --color-board: #1d4a3c;
+  --color-board-2: #275e4d;
+  --color-chalk: #fbfbf4;
+  --color-ink: #1b2433;
+  --color-ink-soft: #4a5568;
+  --color-line: #c9d6df;
+  --color-turmeric: #f3b229;
+  --color-turmeric-soft: #fdf0cf;
+  --color-marigold: #8a5100;
+  --color-peacock: #0e6b74;
+  --color-peacock-dark: #0a535a;
+  --color-peacock-soft: #d7eef0;
+  --color-leaf: #2c7a3f;
+  --color-leaf-soft: #dcf0e0;
+  --color-kumkum: #b3263e;
+  --color-kumkum-soft: #fbe3e7;
+  --color-lotus: #f6dbe6;
+  --color-desk: #f6f7f9;
+
+  --color-subject-math: #fdf0cf;
+  --color-subject-evs: #dcf0e0;
+  --color-subject-english: #dbe9fb;
+  --color-subject-hindi: #f6dbe6;
+  --color-subject-kannada: #fde4cf;
+  --color-subject-social: #e5defc;
+
+  --radius-card: 1.25rem;
+  --radius-tile: 0.75rem;
+
+  --shadow-edge: 0 3px 0 0 rgb(27 36 51 / 0.22);
+  --shadow-edge-lg: 0 5px 0 0 rgb(27 36 51 / 0.22);
+  --shadow-panel: 0 1px 2px rgb(27 36 51 / 0.08);
+
+  --text-kid: 1.125rem;
+  --text-kid--line-height: 1.6;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background: var(--color-sky);
+    overflow-x: hidden;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-turmeric);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  .teacher :focus-visible {
+    outline-color: var(--color-peacock);
+  }
+  button, [role="button"], a {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+@layer components {
+  /* Tappable things sink into their slate edge when pressed. */
+  .press {
+    box-shadow: var(--shadow-edge);
+    transition: transform 80ms ease-out, box-shadow 80ms ease-out;
+  }
+  .press:active:not(:disabled) {
+    transform: translateY(3px);
+    box-shadow: none;
+  }
+  .chalk-dots {
+    background-image: radial-gradient(rgb(251 251 244 / 0.12) 1.2px, transparent 1.3px);
+    background-size: 18px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgb(243 178 41 / 0.7); }
+  100% { box-shadow: 0 0 0 18px rgb(243 178 41 / 0); }
+}
+.listening-ring {
+  animation: pulse-ring 1.2s ease-out infinite;
+}

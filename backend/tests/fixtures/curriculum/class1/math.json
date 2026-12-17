@@ -1,0 +1,45 @@
+[
+  {
+    "id": "t1-math-counting",
+    "class_level": 1,
+    "subject": "math",
+    "topic_key": "counting-to-10",
+    "teaches_language": null,
+    "source": {"framework": "NCERT", "reference": "Class 1 Maths: counts objects up to 10", "note": "Test fixture."},
+    "translations": {
+      "en": {
+        "title": "Counting to 10",
+        "objectives": ["Count objects up to 10"],
+        "concepts": ["Touch each thing once while counting."],
+        "explanation": "Count one by one. Touch each thing once. The last number you say is how many.",
+        "examples": ["Count the bananas: 1, 2, 3, 4, 5. There are 5 bananas."],
+        "activities": ["Count the spoons in your kitchen."],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "How many fingers on one hand?", "answer": "5", "accepted_answers": ["five"], "explanation": "One hand has 5 fingers.", "hint": "Touch each finger and count.", "difficulty": 1}
+        ]
+      },
+      "hi": {
+        "title": "10 तक गिनती",
+        "objectives": ["10 तक चीज़ें गिनना"],
+        "concepts": ["गिनते समय हर चीज़ को एक बार छुओ।"],
+        "explanation": "एक-एक करके गिनो। हर चीज़ को एक बार छुओ। आखिरी संख्या बताती है कितनी हैं।",
+        "examples": ["केले गिनो: 1, 2, 3, 4, 5। कुल 5 केले हैं।"],
+        "activities": ["रसोई में चम्मच गिनो।"],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "एक हाथ में कितनी उँगलियाँ हैं?", "answer": "5", "accepted_answers": ["पाँच", "५"], "explanation": "एक हाथ में 5 उँगलियाँ होती हैं।", "hint": "हर उँगली छूकर गिनो।", "difficulty": 1}
+        ]
+      },
+      "kn": {
+        "title": "10 ರವರೆಗೆ ಎಣಿಕೆ",
+        "objectives": ["10 ರವರೆಗೆ ವಸ್ತುಗಳನ್ನು ಎಣಿಸುವುದು"],
+        "concepts": ["ಎಣಿಸುವಾಗ ಪ್ರತಿ ವಸ್ತುವನ್ನು ಒಮ್ಮೆ ಮುಟ್ಟು."],
+        "explanation": "ಒಂದೊಂದಾಗಿ ಎಣಿಸು. ಪ್ರತಿ ವಸ್ತುವನ್ನು ಒಮ್ಮೆ ಮುಟ್ಟು. ಕೊನೆಯ ಸಂಖ್ಯೆಯೇ ಒಟ್ಟು ಎಷ್ಟು ಎಂದು ಹೇಳುತ್ತದೆ.",
+        "examples": ["ಬಾಳೆಹಣ್ಣುಗಳನ್ನು ಎಣಿಸು: 1, 2, 3, 4, 5. ಒಟ್ಟು 5 ಬಾಳೆಹಣ್ಣು."],
+        "activities": ["ಅಡುಗೆಮನೆಯಲ್ಲಿ ಚಮಚಗಳನ್ನು ಎಣಿಸು."],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "ಒಂದು ಕೈಯಲ್ಲಿ ಎಷ್ಟು ಬೆರಳುಗಳಿವೆ?", "answer": "5", "accepted_answers": ["ಐದು", "೫"], "explanation": "ಒಂದು ಕೈಯಲ್ಲಿ 5 ಬೆರಳುಗಳಿವೆ.", "hint": "ಪ್ರತಿ ಬೆರಳನ್ನು ಮುಟ್ಟಿ ಎಣಿಸು.", "difficulty": 1}
+        ]
+      }
+    }
+  }
+]

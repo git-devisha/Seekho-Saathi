@@ -1,0 +1,103 @@
+[
+  {
+    "id": "t3-math-addition-carry",
+    "class_level": 3,
+    "subject": "math",
+    "topic_key": "addition-with-carrying",
+    "teaches_language": null,
+    "source": {"framework": "NCERT", "reference": "Class 3 Maths: adds numbers with regrouping", "note": "Test fixture."},
+    "translations": {
+      "en": {
+        "title": "Adding with carrying",
+        "objectives": ["Add two-digit numbers with carrying"],
+        "concepts": ["When ones add up to 10 or more, carry 1 ten to the tens place."],
+        "explanation": "First add the ones. If the ones make 10 or more, keep the ones digit and carry 1 ten. Then add the tens with the carried ten.",
+        "examples": ["Ravi has 27 mangoes and gets 15 more. 7 + 5 = 12, write 2 and carry 1. 2 + 1 + 1 = 4. So 42 mangoes.", "At the mela Asha buys 18 bangles, then 6 more. 8 + 6 = 14, write 4 and carry 1. So 24 bangles."],
+        "activities": ["Bundle 10 sticks with a rubber band to make one ten."],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "What is 27 + 15?", "answer": "42", "explanation": "7 + 5 = 12. Write 2, carry 1. 2 + 1 + 1 = 4. Answer 42.", "hint": "Add the ones first: 7 + 5.", "difficulty": 1,
+           "misconceptions": [{"wrong_answer": "32", "label": "forgot-to-carry", "explanation": "You added the ones but forgot to carry the 1 ten."}, {"wrong_answer": "312", "label": "wrote-full-ones-sum", "explanation": "12 ones is 1 ten and 2 ones. Carry the ten."}]},
+          {"id": "q2", "type": "mcq", "prompt": "38 + 24 = ?", "options": ["52", "62", "512"], "answer": "62", "explanation": "8 + 4 = 12, carry 1. 3 + 2 + 1 = 6. Answer 62.", "hint": "8 + 4 makes more than 10.", "difficulty": 2,
+           "misconceptions": [{"wrong_answer": "52", "label": "forgot-to-carry", "explanation": "Remember to add the carried ten."}]},
+          {"id": "q3", "type": "number", "prompt": "Meena had 46 rupees and got 38 more. How many rupees now?", "answer": "84", "explanation": "6 + 8 = 14, carry 1. 4 + 3 + 1 = 8. Answer 84.", "hint": "Start with 6 + 8.", "difficulty": 3}
+        ]
+      },
+      "hi": {
+        "title": "हासिल वाला जोड़",
+        "objectives": ["हासिल के साथ दो अंकों की संख्याएँ जोड़ना"],
+        "concepts": ["जब इकाई का जोड़ 10 या ज़्यादा हो, तो 1 दहाई हासिल लो।"],
+        "explanation": "पहले इकाई जोड़ो। अगर इकाई 10 या ज़्यादा हो जाए, तो इकाई का अंक लिखो और 1 हासिल लो। फिर दहाई में हासिल जोड़ो।",
+        "examples": ["रवि के पास 27 आम हैं और 15 और मिले। 7 + 5 = 12, 2 लिखो और 1 हासिल। 2 + 1 + 1 = 4। कुल 42 आम।", "मेले में आशा ने 18 चूड़ियाँ लीं, फिर 6 और। 8 + 6 = 14, 4 लिखो और 1 हासिल। कुल 24 चूड़ियाँ।"],
+        "activities": ["10 तीलियों को रबर से बाँधकर एक दहाई बनाओ।"],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "27 + 15 कितना है?", "answer": "42", "accepted_answers": ["४२"], "explanation": "7 + 5 = 12। 2 लिखो, 1 हासिल। 2 + 1 + 1 = 4। उत्तर 42।", "hint": "पहले इकाई जोड़ो: 7 + 5।", "difficulty": 1,
+           "misconceptions": [{"wrong_answer": "32", "label": "forgot-to-carry", "explanation": "तुमने इकाई जोड़ी पर हासिल जोड़ना भूल गए।"}, {"wrong_answer": "312", "label": "wrote-full-ones-sum", "explanation": "12 इकाई मतलब 1 दहाई और 2 इकाई।"}]},
+          {"id": "q2", "type": "mcq", "prompt": "38 + 24 = ?", "options": ["52", "62", "512"], "answer": "62", "explanation": "8 + 4 = 12, 1 हासिल। 3 + 2 + 1 = 6। उत्तर 62।", "hint": "8 + 4, 10 से ज़्यादा है।", "difficulty": 2,
+           "misconceptions": [{"wrong_answer": "52", "label": "forgot-to-carry", "explanation": "हासिल वाली दहाई जोड़ना याद रखो।"}]},
+          {"id": "q3", "type": "number", "prompt": "मीना के पास 46 रुपये थे, 38 और मिले। अब कितने रुपये?", "answer": "84", "explanation": "6 + 8 = 14, 1 हासिल। 4 + 3 + 1 = 8। उत्तर 84।", "hint": "6 + 8 से शुरू करो।", "difficulty": 3}
+        ]
+      },
+      "kn": {
+        "title": "ದಶಕ ಸಾಗಿಸುವ ಸಂಕಲನ",
+        "objectives": ["ದಶಕ ಸಾಗಿಸಿ ಎರಡು ಅಂಕಿಯ ಸಂಖ್ಯೆಗಳನ್ನು ಕೂಡಿಸುವುದು"],
+        "concepts": ["ಬಿಡಿಗಳ ಮೊತ್ತ 10 ಅಥವಾ ಹೆಚ್ಚಾದರೆ, 1 ದಶಕವನ್ನು ಹತ್ತರ ಸ್ಥಾನಕ್ಕೆ ಸಾಗಿಸು."],
+        "explanation": "ಮೊದಲು ಬಿಡಿಗಳನ್ನು ಕೂಡಿಸು. ಬಿಡಿಗಳು 10 ಅಥವಾ ಹೆಚ್ಚಾದರೆ, ಬಿಡಿ ಅಂಕಿ ಬರೆದು 1 ದಶಕ ಸಾಗಿಸು. ನಂತರ ದಶಕಗಳನ್ನು ಸಾಗಿಸಿದ ದಶಕದೊಂದಿಗೆ ಕೂಡಿಸು.",
+        "examples": ["ರವಿಯ ಬಳಿ 27 ಮಾವಿನಹಣ್ಣುಗಳಿವೆ, ಇನ್ನೂ 15 ಸಿಕ್ಕವು. 7 + 5 = 12, 2 ಬರೆ, 1 ಸಾಗಿಸು. 2 + 1 + 1 = 4. ಒಟ್ಟು 42 ಮಾವಿನಹಣ್ಣು.", "ಜಾತ್ರೆಯಲ್ಲಿ ಆಶಾ 18 ಬಳೆ ಕೊಂಡಳು, ನಂತರ ಇನ್ನೂ 6. 8 + 6 = 14, 4 ಬರೆ, 1 ಸಾಗಿಸು. ಒಟ್ಟು 24 ಬಳೆ."],
+        "activities": ["10 ಕಡ್ಡಿಗಳನ್ನು ರಬ್ಬರ್‌ನಿಂದ ಕಟ್ಟಿ ಒಂದು ದಶಕ ಮಾಡು."],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "27 + 15 ಎಷ್ಟು?", "answer": "42", "accepted_answers": ["೪೨"], "explanation": "7 + 5 = 12. 2 ಬರೆ, 1 ಸಾಗಿಸು. 2 + 1 + 1 = 4. ಉತ್ತರ 42.", "hint": "ಮೊದಲು ಬಿಡಿಗಳನ್ನು ಕೂಡಿಸು: 7 + 5.", "difficulty": 1,
+           "misconceptions": [{"wrong_answer": "32", "label": "forgot-to-carry", "explanation": "ನೀನು ಬಿಡಿಗಳನ್ನು ಕೂಡಿಸಿದೆ, ಆದರೆ ಸಾಗಿಸಿದ 1 ದಶಕವನ್ನು ಮರೆತೆ."}, {"wrong_answer": "312", "label": "wrote-full-ones-sum", "explanation": "12 ಬಿಡಿ ಎಂದರೆ 1 ದಶಕ ಮತ್ತು 2 ಬಿಡಿ."}]},
+          {"id": "q2", "type": "mcq", "prompt": "38 + 24 = ?", "options": ["52", "62", "512"], "answer": "62", "explanation": "8 + 4 = 12, 1 ಸಾಗಿಸು. 3 + 2 + 1 = 6. ಉತ್ತರ 62.", "hint": "8 + 4 ಹತ್ತಕ್ಕಿಂತ ಹೆಚ್ಚು.", "difficulty": 2,
+           "misconceptions": [{"wrong_answer": "52", "label": "forgot-to-carry", "explanation": "ಸಾಗಿಸಿದ ದಶಕವನ್ನು ಕೂಡಿಸಲು ಮರೆಯಬೇಡ."}]},
+          {"id": "q3", "type": "number", "prompt": "ಮೀನಾಳ ಬಳಿ 46 ರೂಪಾಯಿ ಇತ್ತು, ಇನ್ನೂ 38 ಸಿಕ್ಕಿತು. ಈಗ ಎಷ್ಟು ರೂಪಾಯಿ?", "answer": "84", "explanation": "6 + 8 = 14, 1 ಸಾಗಿಸು. 4 + 3 + 1 = 8. ಉತ್ತರ 84.", "hint": "6 + 8 ರಿಂದ ಶುರು ಮಾಡು.", "difficulty": 3}
+        ]
+      }
+    }
+  },
+  {
+    "id": "t3-math-shapes",
+    "class_level": 3,
+    "subject": "math",
+    "topic_key": "shapes-and-sides",
+    "teaches_language": null,
+    "source": {"framework": "NCERT", "reference": "Class 3 Maths: identifies 2D shapes by sides and corners", "note": "Test fixture."},
+    "translations": {
+      "en": {
+        "title": "Shapes and their sides",
+        "objectives": ["Count sides and corners of triangles, squares and rectangles"],
+        "concepts": ["A triangle has 3 sides. A square has 4 equal sides."],
+        "explanation": "Shapes have sides and corners. A triangle has 3 sides. A square has 4 equal sides. A circle has no corners.",
+        "examples": ["A samosa looks like a triangle. A carrom board is a square."],
+        "activities": ["Find 3 square things in your home."],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "How many sides does a triangle have?", "answer": "3", "accepted_answers": ["three"], "explanation": "Tri means three. A triangle has 3 sides.", "hint": "Think of a samosa and count its edges.", "difficulty": 1},
+          {"id": "q2", "type": "text", "prompt": "Which shape has no corners?", "answer": "circle", "explanation": "A circle is round, so it has no corners.", "hint": "Think of a roti.", "difficulty": 2}
+        ]
+      },
+      "hi": {
+        "title": "आकृतियाँ और उनकी भुजाएँ",
+        "objectives": ["त्रिभुज, वर्ग और आयत की भुजाएँ और कोने गिनना"],
+        "concepts": ["त्रिभुज की 3 भुजाएँ होती हैं। वर्ग की 4 बराबर भुजाएँ होती हैं।"],
+        "explanation": "आकृतियों की भुजाएँ और कोने होते हैं। त्रिभुज की 3 भुजाएँ होती हैं। वर्ग की 4 बराबर भुजाएँ होती हैं। गोले का कोई कोना नहीं होता।",
+        "examples": ["समोसा त्रिभुज जैसा दिखता है। कैरम बोर्ड वर्ग है।"],
+        "activities": ["घर में 3 वर्ग जैसी चीज़ें ढूँढो।"],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "त्रिभुज की कितनी भुजाएँ होती हैं?", "answer": "3", "accepted_answers": ["तीन"], "explanation": "त्रिभुज की 3 भुजाएँ होती हैं।", "hint": "समोसे के किनारे गिनो।", "difficulty": 1},
+          {"id": "q2", "type": "text", "prompt": "किस आकृति का कोई कोना नहीं होता?", "answer": "गोला", "accepted_answers": ["वृत्त"], "explanation": "गोला गोल होता है, इसलिए कोई कोना नहीं।", "hint": "रोटी के बारे में सोचो।", "difficulty": 2}
+        ]
+      },
+      "kn": {
+        "title": "ಆಕೃತಿಗಳು ಮತ್ತು ಅವುಗಳ ಬದಿಗಳು",
+        "objectives": ["ತ್ರಿಭುಜ, ಚೌಕ, ಆಯತಗಳ ಬದಿ ಮತ್ತು ಮೂಲೆಗಳನ್ನು ಎಣಿಸುವುದು"],
+        "concepts": ["ತ್ರಿಭುಜಕ್ಕೆ 3 ಬದಿಗಳಿವೆ. ಚೌಕಕ್ಕೆ 4 ಸಮ ಬದಿಗಳಿವೆ."],
+        "explanation": "ಆಕೃತಿಗಳಿಗೆ ಬದಿಗಳು ಮತ್ತು ಮೂಲೆಗಳಿವೆ. ತ್ರಿಭುಜಕ್ಕೆ 3 ಬದಿಗಳಿವೆ. ಚೌಕಕ್ಕೆ 4 ಸಮ ಬದಿಗಳಿವೆ. ವೃತ್ತಕ್ಕೆ ಮೂಲೆಗಳಿಲ್ಲ.",
+        "examples": ["ಸಮೋಸ ತ್ರಿಭುಜದಂತೆ ಕಾಣುತ್ತದೆ. ಕೇರಂ ಬೋರ್ಡ್ ಚೌಕ."],
+        "activities": ["ಮನೆಯಲ್ಲಿ 3 ಚೌಕದ ವಸ್ತುಗಳನ್ನು ಹುಡುಕು."],
+        "questions": [
+          {"id": "q1", "type": "number", "prompt": "ತ್ರಿಭುಜಕ್ಕೆ ಎಷ್ಟು ಬದಿಗಳಿವೆ?", "answer": "3", "accepted_answers": ["ಮೂರು"], "explanation": "ತ್ರಿಭುಜಕ್ಕೆ 3 ಬದಿಗಳಿವೆ.", "hint": "ಸಮೋಸದ ಅಂಚುಗಳನ್ನು ಎಣಿಸು.", "difficulty": 1},
+          {"id": "q2", "type": "text", "prompt": "ಯಾವ ಆಕೃತಿಗೆ ಮೂಲೆಗಳಿಲ್ಲ?", "answer": "ವೃತ್ತ", "explanation": "ವೃತ್ತ ದುಂಡಗಿದೆ, ಅದಕ್ಕೆ ಮೂಲೆಗಳಿಲ್ಲ.", "hint": "ರೊಟ್ಟಿಯ ಬಗ್ಗೆ ಯೋಚಿಸು.", "difficulty": 2}
+        ]
+      }
+    }
+  }
+]

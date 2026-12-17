@@ -1,0 +1,26 @@
+# env & secrets
+.env
+backend/data/
+
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+node_modules/
+frontend/dist/
+frontend/dev-dist/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+
+# os / editor
+.DS_Store
+Thumbs.db
+
+# local-only
+.claude/
+archive/
+.mcp.json
