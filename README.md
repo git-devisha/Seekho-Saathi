@@ -8,6 +8,25 @@ Children pick their language and class, open a lesson, ask questions by voice or
 
 ---
 
+## Contents
+
+[The problem](#the-problem) · [Features](#features) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Project structure](#project-structure) · [Development](#development) · [Known limitations](#known-limitations) · [Privacy](#privacy)
+
+## The problem
+
+Many children in rural Indian primary schools have limited reading ability, are not comfortable in English, share a low-end Android phone and have unreliable internet. Seekho Saathi is designed around these constraints:
+
+| Constraint | Design response |
+|---|---|
+| Limited reading ability | Lessons can be heard aloud, and questions can be asked by voice |
+| Not comfortable in English | Hindi, Kannada and English, switchable mid-lesson |
+| Shared phone | Several pseudonymous profiles per device |
+| Unreliable internet | Lessons and quizzes are cached, and progress syncs later |
+
+## Demo
+
+> _Add the demo video link here._
+
 ## Features
 
 **Student app** (mobile-first PWA, built for low-end Android phones)
@@ -28,9 +47,39 @@ Children pick their language and class, open a lesson, ask questions by voice or
 - Providers: **mock** (default, no API key, deterministic), **Google Gemini**, **OpenAI**
 - Safety checks run before the model: personal-information detection, prompt-injection and off-topic redirects; model output is schema-validated with a curriculum-based fallback
 
-## Quick start (Windows)
+## How it works
 
-Requirements: **Node.js 20+** and either **[uv](https://docs.astral.sh/uv/)** (recommended — it fetches Python 3.12 for you) or **Python 3.11+**.
+```mermaid
+flowchart LR
+    S[Student app] --> API[FastAPI backend]
+    T[Teacher portal] --> API
+    S --> IDB[(IndexedDB<br/>offline store)]
+    API --> DB[(SQLite)]
+    API --> A[Tutor agent]
+    A --> R[BM25 curriculum retrieval]
+    A --> P[Mock, Gemini or OpenAI]
+```
+
+### What happens when a child asks Saathi a question
+
+1. **Safety check.** Personal information, prompt injection and unsafe or off-topic messages are redirected before reaching the model.
+2. **Retrieval.** The agent searches the curriculum first, so the answer is grounded in lesson content.
+3. **Evaluation.** If the child is answering a question, fixed rules (not the model) decide whether it is correct, and progress is recorded.
+4. **Generation.** The provider may call an approved set of tools, within a limit of 4 steps and a 20-second time budget.
+5. **Validation.** The reply is checked for structure, language and leaked contact details. If it fails, a reply built from the curriculum is used instead.
+
+### Key design decisions
+
+| Decision | Reason |
+|---|---|
+| Rule-based answer checking | Marking is repeatable and can be tested |
+| Mock provider by default | The project can be run and assessed without an API key or cost |
+| BM25 rather than vector search | A simpler starting point, to be changed only if evaluation shows a gain |
+| Browser speech recognition and synthesis | No audio is sent to or stored by this backend |
+
+## Quick start
+
+**Windows, macOS and Linux.** Requirements: **Node.js 20+** and either **[uv](https://docs.astral.sh/uv/)** (recommended — it fetches Python 3.12 for you) or **Python 3.11+**.
 
 ```bat
 git clone https://github.com/shivam-shaurya/Seekho-Sathi.git
